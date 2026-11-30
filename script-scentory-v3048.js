@@ -383,7 +383,7 @@ function updateDiscoveryFilterSummary(count) {
   if (climateFilter?.value && climateFilter.value !== 'all') labels.push(climateFilter.options[climateFilter.selectedIndex]?.text || climateFilter.value);
   if (sizeFilter?.value && sizeFilter.value !== 'all') labels.push(displayMl(sizeFilter.value));
   if (budgetFilter?.value && budgetFilter.value !== 'all') labels.push(`Within ${Number(budgetFilter.value).toLocaleString('en-BD')} Tk${sizeFilter?.value && sizeFilter.value !== 'all' ? ' for ' + displayMl(sizeFilter.value) : ' starting price'}`);
-  discoveryFilterSummary.textContent = labels.length ? `Matching perfumes · ${labels.join(' · ')}` : 'Explore 150+ perfumes';
+  discoveryFilterSummary.textContent = labels.length ? `Matching perfumes · ${labels.join(' · ')}` : 'Explore perfume decants';
 }
 
 function renderTagPills(p, limit = 4) {
@@ -666,7 +666,7 @@ function injectCatalogueStructuredData() {
   node.textContent = JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: 'Scentory — 150+ perfume choices in Bangladesh',
+    name: 'Scentory — perfume decants in Bangladesh',
     itemListElement: itemList
   });
   document.head.appendChild(node);
