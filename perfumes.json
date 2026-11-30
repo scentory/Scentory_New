@@ -787,17 +787,17 @@
     "sizes": {
       "3ml": {
         "price": 445,
-        "available": true,
+        "available": false,
         "premium": false
       },
       "6ml": {
         "price": 829,
-        "available": true,
+        "available": false,
         "premium": true
       },
       "10ml": {
         "price": 1320,
-        "available": true,
+        "available": false,
         "premium": false
       },
       "15ml": {
@@ -1088,22 +1088,22 @@
     "sizes": {
       "3ml": {
         "price": 570,
-        "available": true,
+        "available": false,
         "premium": false
       },
       "6ml": {
         "price": 1100,
-        "available": true,
+        "available": false,
         "premium": true
       },
       "10ml": {
         "price": 1780,
-        "available": true,
+        "available": false,
         "premium": false
       },
       "15ml": {
         "price": 2600,
-        "available": true,
+        "available": false,
         "premium": false
       }
     },

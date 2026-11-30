@@ -21,6 +21,9 @@ for (const [i,p] of products.entries()) {
   if (!['top','heart','base'].every(k => Array.isArray(n[k]))) errors.push(`${at}: notes top/heart/base arrays required (empty only when unverified)`);
   for (const k of ['character','occasions','climates']) if (!Array.isArray(p.profile?.[k])) errors.push(`${at}: profile.${k} must be an array`);
   if (!['inspired-by-comparison','not-marketed-as-inspired-by','inspiration-not-verified'].includes(p.details?.comparisonType)) errors.push(`${at}: invalid details.comparisonType`);
+  if (p.status === 'upcoming' && Object.values(p.sizes || {}).some(s => s.available !== false)) errors.push(`${at}: upcoming products must have all decant sizes unavailable`);
+  if (p.status === 'out' && Object.values(p.sizes || {}).some(s => s.available !== false)) errors.push(`${at}: out-of-stock products must have all decant sizes unavailable`);
+  for (const [size, rec] of Object.entries(p.sizes || {})) { const label = `${size.replace('ml',' ML')}`; if (p.prices && p.prices[label] !== undefined && p.prices[label] !== rec.price) errors.push(`${at}: prices.${label} does not match sizes.${size}.price`); }
   if (!Array.isArray(p.details?.comparisonSources)) errors.push(`${at}: details.comparisonSources must be an array`);
   if (p.details?.comparisonType === 'inspired-by-comparison' && !p.details.comparisonSources.length) errors.push(`${at}: inspired-by comparison requires evidence URLs`);
   if (!['inspired-by-comparison','not-marketed-as-inspired-by','inspiration-not-verified'].includes(p.details?.comparisonType)) errors.push(`${at}: invalid details.comparisonType`);
