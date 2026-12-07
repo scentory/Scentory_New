@@ -5,7 +5,7 @@ const WHATSAPP_NUMBER = '8801410939978';
 const FACEBOOK_PAGE_URL = 'https://m.me/Scentorybd';
 // Paste your deployed Google Apps Script Web App URL below. Keep it blank until setup.
 const GOOGLE_SCRIPT_URL = ''; // Example: https://script.google.com/macros/s/XXXXX/exec
-const DATA_VERSION = '6700';
+const DATA_VERSION = '7400';
 const BEST_SELLING_IDS = [
   'dior-sauvage-edt',
   'jpg-le-male-le-parfum',
@@ -22,8 +22,9 @@ const BEST_SELLING_IDS = [
 ];
 
 // The carousel is populated from perfumes.json using newArrivalSequence.
-// Add a higher sequence only to a genuinely new perfume; price/poster edits do not count. The newest 12 are shown.
+// Fixed 11-card rotation: newest is the active centre card; the oldest drops from this carousel only.
 let HOT_ARRIVAL_IDS = [
+  'eau-de-brun-by-french-avenue',
   'lattafa-angham-edp',
   'kiss-and-sea-nicotine',
   'rayhaan-palawan',
@@ -34,7 +35,6 @@ let HOT_ARRIVAL_IDS = [
   'ameer-al-oudh-intense-oud-edp',
   'spicebomb-extreme',
   'hawas-diva-edp',
-  'rave-now-women-edp',
 ];
 
 
@@ -126,6 +126,8 @@ function syncModalBodyState() {
 
 const taka = amount => `${Number(amount || 0).toLocaleString('en-BD')} Tk`;
 const displayMl = ml => ml.replace('ml', ' ML');
+const SPRAY_ESTIMATES = {3: '55–60', 6: '100–110', 10: '140–150', 15: '200–220'};
+const sprayEstimate = ml => SPRAY_ESTIMATES[Number.parseInt(ml, 10)] || 'Not estimated';
 const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, char => ({
   '&': '&amp;',
   '<': '&lt;',
@@ -494,7 +496,7 @@ function renderProductCardV3002(p) {
   const options=Object.entries(p.sizes||{}).map(([ml,s])=>`<option value="${escapeHtml(ml)}" ${!s.available||s.price==null?'disabled':''}>${escapeHtml(displayMl(ml))}${!s.available||s.price==null?' — Unavailable':''}</option>`).join('');
   return `<article id="perfume-${escapeHtml(p.id)}" data-perfume-id="${escapeHtml(p.id)}" class="product v31-card ${available.length&&!upcoming?'':'sold-out'}">
     <a class="product-image-wrap" href="${encodeURIComponent(p.id)}.html" aria-label="View ${escapeHtml(p.name)}"><img class="product-image" ${imageAttrs(p)} alt="${escapeHtml(p.name)}" loading="lazy" decoding="async"></a>
-    <div class="product-main">${window.SaleCampaign?.badge(p) || ''}<h3><a href="${encodeURIComponent(p.id)}.html">${escapeHtml(p.name)}</a></h3><p class="v31-notes">${escapeHtml(notes||'Perfume decant')}</p><strong class="v31-from">${upcoming?'Coming soon · From '+taka(min):displayPrice!=null?(chosen ? displayMl(chosen)+' · ' : 'From ')+(p._saleActive && pricedItem ? window.SaleCampaign.priceMarkup(pricedItem) : taka(displayPrice)):'Currently unavailable'}</strong>
+    <div class="product-main">${window.SaleCampaign?.badge(p) || ''}<h3><a href="${encodeURIComponent(p.id)}.html">${escapeHtml(p.name)}</a></h3><p class="v31-notes">${escapeHtml(notes||'Perfume decant')}</p><strong class="v31-from">${upcoming?'Coming soon':displayPrice!=null?(chosen ? displayMl(chosen)+' · ' : 'From ')+(p._saleActive && pricedItem ? window.SaleCampaign.priceMarkup(pricedItem) : taka(displayPrice)):'Currently unavailable'}</strong>
     <div class="v31-quick" data-id="${escapeHtml(p.id)}"><label for="v31-${escapeHtml(p.id)}">Choose size</label><select id="v31-${escapeHtml(p.id)}" class="v31-size" data-id="${escapeHtml(p.id)}" ${available.length&&!upcoming?'':'disabled'}><option value="">Select size</option>${options}</select><div class="v31-selection" aria-live="polite">Select a size to see price and sprays</div><button class="v31-add" type="button" data-id="${escapeHtml(p.id)}" disabled>Add to My Picks</button></div>
     <div class="s85-card-links"><a class="details-link" href="${encodeURIComponent(p.id)}.html">View Details</a><button type="button" class="s85-compare-trigger" data-compare-id="${escapeHtml(p.id)}">+ Compare</button></div></div></article>`;
 }
@@ -681,7 +683,7 @@ async function loadPerfumes() {
     const automaticArrivals = perfumes
       .filter(p => Number.isFinite(Number(p.newArrivalSequence)) && !isUpcoming(p))
       .sort((a, b) => Number(b.newArrivalSequence) - Number(a.newArrivalSequence))
-      .slice(0, 12);
+      .slice(0, 11);
     if (automaticArrivals.length) HOT_ARRIVAL_IDS = automaticArrivals.map(p => p.id);
     window.ScentoryAnniversary?.applyToCatalogue(perfumes);
     window.SaleCampaign?.applyToCatalogue(perfumes);
@@ -1260,7 +1262,7 @@ function toggleCartItem(id, ml, sourceEl = null) {
 function changeQty(key, delta) {
   const item = cart.find(i => i.key === key);
   if (!item) return;
-  item.qty += delta;
+  item.qty = Math.min(20, item.qty + delta);
   if (item.qty <= 0) cart = cart.filter(i => i.key !== key);
   saveCart();
   renderCart();
@@ -1551,6 +1553,11 @@ function restoreCart() {
   try { cart = JSON.parse(localStorage.getItem('scentoryCart') || '[]'); }
   catch { cart = []; }
 }
+function syncCartFromStorage() {
+  try { const stored = JSON.parse(localStorage.getItem('scentoryCart') || '[]'); cart = Array.isArray(stored) ? stored : []; }
+  catch { cart = []; }
+  if (perfumes.length) { renderCart(); updatePriceTileStates(); }
+}
 function saveCustomerData() {
   const data = {
     name: customerName?.value || '',
@@ -1708,6 +1715,8 @@ document.addEventListener('focusin', event => {
 
 restoreCart();
 restoreCustomerData();
+window.addEventListener('scentory-cart-change', syncCartFromStorage);
+window.addEventListener('storage', event => { if (!event.key || event.key === 'scentoryCart') syncCartFromStorage(); });
 
 // Keep fixed-header spacing accurate across mobile orientation, browser UI and font/layout changes.
 window.addEventListener('resize', syncTopbarHeight, { passive: true });
@@ -1752,7 +1761,7 @@ document.addEventListener('change',function(e){
  const p=perfumes.find(x=>x.id===select.dataset.id),item=p?.sizes?.[select.value];
  const card=select.closest('.v31-quick'),label=card?.querySelector('.v31-selection'),add=card?.querySelector('.v31-add');
  if(p?.status==='upcoming'||!item?.available||item.price==null){if(label)label.textContent='Select an available size';if(add)add.disabled=true;return}
- const ml=parseInt(select.value,10);if(label)label.innerHTML=`${p._saleActive ? window.SaleCampaign.priceMarkup(item) : taka(item.price)} · Approx. ${ml*10}–${ml*15} sprays`;
+ const ml=parseInt(select.value,10);if(label)label.innerHTML=`${p._saleActive ? window.SaleCampaign.priceMarkup(item) : taka(item.price)} · Approx. ${sprayEstimate(ml)} sprays`;
  if(add){add.disabled=false;add.dataset.ml=select.value;add.textContent=getCartItem(p.id,select.value)?'Remove from My Picks':'Add to My Picks'}
 });
 document.addEventListener('click',function(e){

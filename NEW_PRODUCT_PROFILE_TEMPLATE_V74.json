@@ -1,0 +1,45 @@
+{
+  "name": "NEW PERFUME PROFILE TEMPLATE — SCENTORY V74",
+  "required_fields": [
+    "keyNotes",
+    "notes.top",
+    "notes.heart",
+    "notes.base",
+    "performance",
+    "projection",
+    "bestWear",
+    "comparison",
+    "sourceNote",
+    "sources"
+  ],
+  "field_guidance": {
+    "keyNotes": "Concise summary of the most recognisable notes.",
+    "notes.top": "Top notes from an official or clearly attributed source.",
+    "notes.heart": "Heart notes from an official or clearly attributed source.",
+    "notes.base": "Base notes from an official or clearly attributed source.",
+    "performance": "Only publish supported longevity guidance; distinguish SCENTORY guidance from manufacturer claims and add variability caveat.",
+    "projection": "Only publish supported projection guidance; otherwise use Not verified / not published.",
+    "bestWear": "Label as SCENTORY guidance unless an official source explicitly states it.",
+    "comparison": "State reviewer/community comparisons as such; do not imply identical formula, affiliation or confirmed dupe.",
+    "sourceNote": "Explain provenance, verification status and any limitations.",
+    "sources": "Array of {title,url,type}; use real HTTPS source URLs only."
+  },
+  "example_empty_record": {
+    "details": {
+      "verification": "pending-review",
+      "notes": {
+        "top": [],
+        "heart": [],
+        "base": [],
+        "pyramidStatus": "pending-verification"
+      },
+      "keyNotes": "",
+      "performance": "Not verified / not published.",
+      "projection": "Not verified / not published.",
+      "bestWear": "Not specified.",
+      "comparison": "No confirmed exact dupe.",
+      "sourceNote": "Profile awaiting source review.",
+      "sources": []
+    }
+  }
+}

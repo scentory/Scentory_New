@@ -2665,7 +2665,7 @@
         "premium": false
       }
     },
-    "image": "hawas-ice-edp.webp",
+    "image": "hawas-ice-edp-poster-v74.jpg",
     "tags": [
       "Aquatic",
       "Summer",
@@ -16357,5 +16357,121 @@
       "comparisonType": "inspiration-not-verified",
       "comparisonSources": []
     }
+  },
+  {
+    "id": "eau-de-brun-by-french-avenue",
+    "name": "Eau de Brun by French Avenue",
+    "status": "available",
+    "image": "eau-de-brun-french-avenue-poster-v74.png",
+    "tags": [
+      "Citrus",
+      "Warm Spicy",
+      "Floral",
+      "Amber",
+      "Vanilla",
+      "Woody"
+    ],
+    "recommendation": "A bright citrus opening with blood orange, bergamot, cardamom and cinnamon, moving into orange blossom and lavender over a warm amber, vanilla and woody base.",
+    "profile": {
+      "schemaVersion": 2,
+      "character": [
+        "citrus",
+        "warm spicy",
+        "floral",
+        "amber",
+        "vanilla",
+        "woody"
+      ],
+      "occasions": [
+        "daily",
+        "casual",
+        "date"
+      ],
+      "climates": [
+        "spring",
+        "ac",
+        "cool"
+      ],
+      "strength": 3,
+      "projection": 0,
+      "longevity": 0,
+      "sweetness": 3,
+      "freshness": 3,
+      "warmth": 4,
+      "officeSafety": 3,
+      "heatSafety": 3,
+      "versatility": 3,
+      "evidence": "user-supplied-launch-release-excerpt",
+      "reviewedAt": "2026-12-07",
+      "topPickEligible": false,
+      "scope": "perfume"
+    },
+    "details": {
+      "verification": "scentory-supplied",
+      "notes": {
+        "top": [
+          "Bergamot",
+          "Lemon",
+          "Blood Orange",
+          "Cardamom",
+          "Cinnamon"
+        ],
+        "heart": [
+          "Orange Blossom",
+          "Lavender",
+          "Tonka Bean",
+          "Akigalawood",
+          "Rosyfolia"
+        ],
+        "base": [
+          "Dry Amber",
+          "Vanilla",
+          "Musk",
+          "Mahonial",
+          "Ebelia"
+        ],
+        "pyramidStatus": "user-supplied-launch-press-release-excerpt"
+      },
+      "keyNotes": "Bergamot, Blood Orange, Cardamom, Orange Blossom, Vanilla, Dry Amber",
+      "performance": "Approx. 8–10 hours on clothes (SCENTORY poster guidance). Actual performance varies with use, weather, fabric and skin chemistry.",
+      "projection": "Not verified / not published. No projection estimate is provided.",
+      "bestWear": "Suggested for daytime outings or evenings in mild weather (SCENTORY poster guidance).",
+      "comparison": "No confirmed exact dupe.",
+      "overview": "A citrus-led warm fragrance with spicy, floral, vanilla, amber and woody facets.",
+      "profileScope": "perfume",
+      "sourceNote": "The note pyramid is taken from the launch press-release excerpt supplied to Scentory. The source URL was not supplied for independent link verification. Longevity and best-wear details are attributed to the Scentory poster; projection is not verified.",
+      "sources": [],
+      "comparisonType": "not-marketed-as-inspired-by",
+      "comparisonSources": []
+    },
+    "sizes": {
+      "3ml": {
+        "price": 260,
+        "available": true,
+        "premium": false
+      },
+      "6ml": {
+        "price": 460,
+        "available": true,
+        "premium": true
+      },
+      "10ml": {
+        "price": 680,
+        "available": true,
+        "premium": false
+      },
+      "15ml": {
+        "price": 970,
+        "available": false,
+        "premium": false
+      }
+    },
+    "prices": {
+      "3 ML": 260,
+      "6 ML": 460,
+      "10 ML": 680,
+      "15 ML": 970
+    },
+    "newArrivalSequence": 12
   }
 ]

@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Teko:wght@500;600;700&display=swap');
+/* SCENTORY V74 temporary DOOMSDAY visual layer. Original layout, glass and gradients remain intact. */
+body.scentory-doomsday {
+  color:#f3f6f7 !important;
+  background-color:#050709 !important;
+  font-family:'Inter',ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif !important;
+  background-image:
+    radial-gradient(1000px 520px at 50% -12%, rgba(14,116,83,.24), transparent 66%),
+    radial-gradient(720px 520px at 100% 34%, rgba(126,20,43,.14), transparent 68%),
+    radial-gradient(700px 460px at 0% 72%, rgba(31,73,85,.13), transparent 70%),
+    linear-gradient(180deg,#050709 0%,#090d10 52%,#040506 100%) !important;
+}
+body.scentory-doomsday :is(h1,h2,h3,h4,.section-title strong,.hot-arrivals-tab,.coverflow-card-copy b,.btn,.quick-shop-chip,.site-nav a,.product-size-btn b) {
+  font-family:'Teko','Arial Narrow',sans-serif !important;
+  font-weight:600 !important;
+  letter-spacing:.025em;
+}
+body.scentory-doomsday h1 { letter-spacing:.035em; }
+body.scentory-doomsday h2 { letter-spacing:.025em; }
+body.scentory-doomsday :is(.topbar,.phead,.site-nav,.toolbar,.catalog-panel,.order-card,.hot-arrivals-section,.best-selling-section,.product,.buy-block,.facts,.recommend,.brand-showcase-card,.faq-grid details,.about-stat-card,.s85-comparebar,.s85-compare-card,.s85-compare-modal,.product-global-search .search-suggestions,.discovery-modal-card,.product-modal-card) {
+  background-color:rgba(7,11,13,.68) !important;
+  background-image:
+    linear-gradient(138deg,rgba(27,42,42,.52),rgba(6,9,12,.78) 62%,rgba(7,9,12,.70)),
+    radial-gradient(120% 80% at 0% 0%,rgba(18,150,104,.12),transparent 62%),
+    radial-gradient(100% 75% at 100% 100%,rgba(133,24,49,.10),transparent 65%) !important;
+  border-color:rgba(185,205,208,.23) !important;
+  box-shadow:0 18px 48px rgba(0,0,0,.30),inset 0 1px 0 rgba(255,255,255,.13),inset 0 -1px 0 rgba(255,255,255,.035) !important;
+  backdrop-filter:blur(22px) saturate(150%);
+  -webkit-backdrop-filter:blur(22px) saturate(150%);
+}
+body.scentory-doomsday :is(.topbar,.phead,.site-nav) { border-color:rgba(172,207,199,.24) !important; }
+body.scentory-doomsday :is(.top-search-input,.product-global-search input,input,select,textarea) {
+  color:#f5f7f7 !important;
+  background:linear-gradient(135deg,rgba(220,235,232,.105),rgba(15,23,25,.38)) !important;
+  border-color:rgba(184,207,205,.36) !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.11),0 8px 24px rgba(0,0,0,.15) !important;
+}
+body.scentory-doomsday :is(.scentory-coverflow-card,.rec-card,.anniversary-card) {
+  color:#f5f7f7 !important;
+  background:
+    radial-gradient(115% 72% at 8% 0%,rgba(190,225,213,.20),transparent 60%),
+    radial-gradient(90% 72% at 100% 100%,rgba(117,18,43,.22),transparent 68%),
+    linear-gradient(145deg,rgba(24,55,48,.94),rgba(12,25,26,.96) 55%,rgba(7,11,15,.98)) !important;
+  border-color:rgba(196,218,211,.40) !important;
+  box-shadow:0 28px 66px rgba(0,0,0,.48),0 0 30px rgba(14,140,93,.14),inset 0 1px 0 rgba(255,255,255,.30),inset 0 -1px 0 rgba(255,255,255,.06) !important;
+  backdrop-filter:blur(24px) saturate(165%);
+  -webkit-backdrop-filter:blur(24px) saturate(165%);
+}
+body.scentory-doomsday .scentory-coverflow-card.is-active {
+  border-color:rgba(168,236,207,.78) !important;
+  box-shadow:0 36px 82px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.13),0 0 48px rgba(13,157,103,.26),inset 0 1px 0 rgba(255,255,255,.40) !important;
+}
+body.scentory-doomsday .scentory-coverflow-card::after {
+  background:linear-gradient(90deg,transparent,rgba(186,245,221,.22),rgba(175,35,63,.12),transparent) !important;
+}
+body.scentory-doomsday :is(.coverflow-arrow,.coverflow-dot.is-active,.quick-shop-chip.active) {
+  border-color:rgba(175,232,207,.66) !important;
+  background:linear-gradient(135deg,rgba(20,142,95,.88),rgba(11,65,55,.94)) !important;
+  color:#fff !important;
+  box-shadow:0 8px 24px rgba(0,0,0,.30),inset 0 1px rgba(255,255,255,.26) !important;
+}
+body.scentory-doomsday :is(.btn,.btn.primary,.home-view-all .btn,.order-cta .btn) {
+  color:#f7fbf9 !important;
+  border-color:rgba(183,225,207,.52) !important;
+  background:linear-gradient(135deg,#177d5a,#0b4037 60%,#18282a) !important;
+  box-shadow:0 10px 28px rgba(0,0,0,.30),inset 0 1px 0 rgba(255,255,255,.24) !important;
+}
+body.scentory-doomsday :is(.btn.ghost,.product-size-btn,.price-tile) {
+  color:#edf3f1 !important;
+  border-color:rgba(185,211,207,.27) !important;
+  background:linear-gradient(140deg,rgba(196,222,214,.10),rgba(10,17,19,.58)) !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.12) !important;
+}
+body.scentory-doomsday :is(.product-size-btn.selected,.price-tile.selected) {
+  border-color:rgba(122,225,178,.82) !important;
+  background:linear-gradient(135deg,rgba(14,143,91,.34),rgba(11,27,26,.88)) !important;
+  box-shadow:0 0 24px rgba(16,158,101,.16),inset 0 1px 0 rgba(255,255,255,.17) !important;
+}
+body.scentory-doomsday :is(.tag,.status,.hot-arrivals-tab,.coverflow-card-badge) {
+  border-color:rgba(178,218,204,.36) !important;
+}
+body.scentory-doomsday :is(.v31-from,.anniversary-card-price strong,.cart-price-line,.line-total) { color:#b5f0d2 !important; }
+body.scentory-doomsday a { text-decoration-color:rgba(150,220,190,.38); }
+body.scentory-doomsday :is(button,a,input,select,textarea):focus-visible {
+  outline:2px solid rgba(130,236,188,.88) !important;
+  outline-offset:3px;
+}
+body.scentory-doomsday .profile-source-note { color:#aebdb9 !important; }
+body.scentory-doomsday .s85-compare-modal,body.scentory-doomsday .discovery-modal,body.scentory-doomsday .image-modal,body.scentory-doomsday .product-modal,body.scentory-doomsday .order-policy-modal { background:rgba(2,5,7,.80) !important; backdrop-filter:blur(18px); -webkit-backdrop-filter:blur(18px); }
+body.scentory-doomsday .scentory-liquid-dock { border-color:rgba(178,222,205,.40) !important; background:linear-gradient(145deg,rgba(20,57,48,.72),rgba(4,8,10,.82)) !important; box-shadow:inset 0 1px 0 rgba(230,255,243,.20),inset 0 -1px 0 rgba(143,211,184,.12),0 16px 42px rgba(0,0,0,.48),0 0 24px rgba(16,145,94,.14) !important; }
+body.scentory-doomsday .scentory-liquid-indicator { border-color:rgba(171,237,204,.34) !important; background:linear-gradient(145deg,rgba(22,151,99,.32),rgba(220,242,233,.10) 48%,rgba(119,20,48,.16)) !important; box-shadow:inset 0 1px 0 rgba(241,255,247,.26),0 0 22px rgba(17,151,99,.18) !important; }
+body.scentory-doomsday .scentory-dock-item.active { color:#e8fff3 !important; filter:drop-shadow(0 0 7px rgba(117,232,179,.28)); }
+/* Keep mobile performance predictable: lower blur on narrow devices, preserve the glass tint. */
+@media(max-width:760px){
+  body.scentory-doomsday :is(.topbar,.phead,.site-nav,.toolbar,.catalog-panel,.order-card,.hot-arrivals-section,.best-selling-section,.product,.buy-block,.facts,.recommend,.scentory-coverflow-card,.rec-card,.product-global-search .search-suggestions,.discovery-modal-card,.product-modal-card){backdrop-filter:blur(12px) saturate(135%);-webkit-backdrop-filter:blur(12px) saturate(135%)}
+}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  body.scentory-doomsday :is(.topbar,.phead,.site-nav,.toolbar,.catalog-panel,.order-card,.hot-arrivals-section,.best-selling-section,.product,.buy-block,.facts,.recommend,.scentory-coverflow-card,.rec-card){background-color:rgba(9,14,16,.96) !important}
+}
+@media(prefers-reduced-motion:reduce){body.scentory-doomsday *,body.scentory-doomsday *::before,body.scentory-doomsday *::after{scroll-behavior:auto !important;animation-duration:.01ms !important;transition-duration:.01ms !important}}
