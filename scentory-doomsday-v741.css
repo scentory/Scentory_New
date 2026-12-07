@@ -1,0 +1,360 @@
+/*
+  SCENTORY V74.1 — DOOMSDAY VISUAL ENHANCEMENT
+  Visual benchmark: SCENTORY's previous Vice City / GTA-inspired gradient treatment.
+  Reinterpreted with obsidian, emerald, crimson and metallic-silver colours.
+  All rules are scoped to the temporary body class so the original theme restores cleanly.
+*/
+
+body.scentory-doomsday {
+  --bg: #070a0c;
+  --bg2: #101714;
+  --card: rgba(17, 29, 25, .76);
+  --card2: rgba(21, 24, 29, .82);
+  --text: #f4f7f5;
+  --muted: #b8c4bf;
+  --line: rgba(160, 202, 184, .24);
+  --line2: rgba(185, 216, 203, .40);
+  --accent: #a9e6c7;
+  --accent2: #2e9b70;
+  --tile: rgba(143, 203, 174, .09);
+  --tile-selected: linear-gradient(118deg, #a9e6c7 0%, #17835d 48%, #67283d 100%);
+  --gold: #a9e6c7;
+  --glass-edge: rgba(177, 220, 199, .48);
+  color-scheme: dark;
+  color: #f4f7f5 !important;
+  background-color: #070a0c !important;
+  background-image:
+    radial-gradient(ellipse 88% 42% at 50% -7%, rgba(27, 132, 91, .40), transparent 72%),
+    radial-gradient(ellipse 66% 42% at 100% 18%, rgba(132, 28, 54, .34), transparent 72%),
+    radial-gradient(ellipse 72% 48% at 0% 52%, rgba(18, 92, 76, .30), transparent 74%),
+    radial-gradient(ellipse 64% 38% at 70% 92%, rgba(103, 31, 52, .24), transparent 72%),
+    linear-gradient(145deg, #070a0c 0%, #10211b 32%, #17151a 65%, #080a0d 100%) !important;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* Display typography remains Teko; all supporting text remains Inter. */
+body.scentory-doomsday :is(h1,h2,h3,h4,.section-title strong,.hot-arrivals-tab,.coverflow-card-copy b,.btn,.quick-shop-chip,.site-nav a,.product-size-btn b,.eyebrow,.hot-arrival-copy b,.best-seller-copy b) {
+  font-family: 'Teko', 'Arial Narrow', sans-serif !important;
+  font-weight: 600 !important;
+  letter-spacing: .035em;
+}
+body.scentory-doomsday :is(h1,h2) {
+  text-shadow: 0 2px 22px rgba(120, 218, 174, .13), 0 8px 30px rgba(0, 0, 0, .38) !important;
+}
+body.scentory-doomsday :is(p,small,label,input,select,textarea,.muted,.product-reco,.hot-arrival-copy small,.profile-source-note) {
+  font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Header, search, navigation and floating dock: richer translucent glass. */
+body.scentory-doomsday :is(.topbar,.phead) {
+  background:
+    radial-gradient(120% 190% at 0% 0%, rgba(33, 153, 105, .26), transparent 58%),
+    radial-gradient(110% 170% at 100% 0%, rgba(143, 35, 62, .25), transparent 60%),
+    linear-gradient(105deg, rgba(13, 31, 25, .91), rgba(22, 18, 25, .88) 58%, rgba(10, 15, 18, .92)) !important;
+  border-bottom: 1px solid rgba(172, 218, 197, .40) !important;
+  box-shadow: 0 12px 34px rgba(0,0,0,.34), inset 0 1px 0 rgba(255,255,255,.16) !important;
+  backdrop-filter: blur(24px) saturate(165%) !important;
+  -webkit-backdrop-filter: blur(24px) saturate(165%) !important;
+}
+body.scentory-doomsday :is(.top-search-input,.product-global-search input,.cart-pill,.product-cart-link,.site-nav a,.more-nav summary) {
+  color: #f6fbf8 !important;
+  background:
+    linear-gradient(125deg, rgba(169, 230, 199, .17), rgba(15, 34, 29, .42) 48%, rgba(111, 29, 51, .16)) !important;
+  border: 1px solid rgba(180, 218, 202, .48) !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.20), 0 8px 24px rgba(0,0,0,.18) !important;
+  backdrop-filter: blur(18px) saturate(155%);
+  -webkit-backdrop-filter: blur(18px) saturate(155%);
+}
+body.scentory-doomsday :is(.site-nav a:hover,.site-nav a:focus-visible,.more-nav summary:hover) {
+  color: #ffffff !important;
+  background: linear-gradient(115deg, rgba(28, 143, 96, .56), rgba(82, 35, 53, .54)) !important;
+  border-color: rgba(202, 235, 219, .68) !important;
+}
+body.scentory-doomsday :is(.top-search-input,.product-global-search input):focus-visible {
+  outline: 2px solid rgba(157, 239, 196, .9) !important;
+  outline-offset: 2px;
+}
+body.scentory-doomsday .scentory-liquid-dock {
+  background:
+    radial-gradient(130% 150% at 0% 0%, rgba(34, 159, 109, .30), transparent 60%),
+    radial-gradient(110% 150% at 100% 100%, rgba(132, 32, 57, .26), transparent 58%),
+    linear-gradient(135deg, rgba(24, 42, 35, .82), rgba(12, 16, 21, .86)) !important;
+  border-color: rgba(184, 226, 205, .54) !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.23), inset 0 -1px 0 rgba(128,195,163,.12), 0 18px 48px rgba(0,0,0,.48), 0 0 34px rgba(20,144,95,.20) !important;
+  backdrop-filter: blur(26px) saturate(170%) !important;
+  -webkit-backdrop-filter: blur(26px) saturate(170%) !important;
+}
+body.scentory-doomsday .scentory-liquid-indicator {
+  background: linear-gradient(125deg, rgba(38, 166, 113, .40), rgba(185, 218, 204, .16) 52%, rgba(145, 39, 65, .30)) !important;
+  border-color: rgba(190, 235, 211, .50) !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.28), 0 0 25px rgba(34,168,112,.22) !important;
+}
+body.scentory-doomsday .scentory-dock-item.active { color: #eafff2 !important; filter: drop-shadow(0 0 8px rgba(137, 236, 185, .36)); }
+
+/* Hero: retain the existing Scentory photograph, add a cinematic emerald/crimson wash. */
+body.scentory-doomsday .hero {
+  background: #080c0c !important;
+  border-bottom-color: rgba(173, 219, 198, .34) !important;
+  box-shadow: 0 18px 48px rgba(0,0,0,.24);
+}
+body.scentory-doomsday .hero::before {
+  background-image:
+    linear-gradient(125deg, rgba(3, 19, 14, .68), rgba(14, 103, 70, .24) 38%, rgba(112, 26, 49, .34) 72%, rgba(4, 8, 12, .72)),
+    radial-gradient(ellipse at 18% 24%, rgba(33, 165, 111, .24), transparent 42%),
+    radial-gradient(ellipse at 84% 18%, rgba(161, 40, 67, .23), transparent 42%),
+    url("hero-scentory-main-desktop.webp?v=3070") center center / cover no-repeat !important;
+  filter: saturate(1.08) contrast(1.04) !important;
+}
+body.scentory-doomsday .hero::after {
+  background:
+    linear-gradient(180deg, rgba(3, 8, 8, .08), rgba(4, 9, 11, .50)),
+    linear-gradient(90deg, rgba(10, 98, 68, .18), transparent 34%, transparent 66%, rgba(116, 25, 49, .20)),
+    radial-gradient(ellipse at 50% 0%, rgba(194, 235, 213, .10), transparent 62%) !important;
+}
+body.scentory-doomsday .hero .eyebrow {
+  color: #e6f7ed !important;
+  background: linear-gradient(120deg, rgba(21, 103, 75, .66), rgba(40, 26, 36, .70)) !important;
+  border-color: rgba(187, 231, 207, .62) !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.20), 0 0 24px rgba(24,145,97,.16) !important;
+  backdrop-filter: blur(14px);
+}
+body.scentory-doomsday .hero h1 { color: #f7fbf8 !important; text-shadow: 0 3px 26px rgba(0,0,0,.52), 0 0 34px rgba(44,160,111,.18) !important; }
+body.scentory-doomsday .hero p { color: rgba(241,248,244,.90) !important; }
+
+/* Full-page section atmosphere, inspired by the old rich gradient theme. */
+body.scentory-doomsday :is(.decant-copy,.decant-photo-card,.trust-marquee,.catalog-panel,.toolbar,.hot-arrivals-section,.best-selling-section,.reviews-section,.brand-showcase-card,.discovery-studio,.discovery-tool-card,.info-section,.about-section > div:first-child,.about-stat-card,.faq-grid details,.contact-section,.houses-section,.order-card,.product,.buy-block,.facts,.recommend,.rec-card,.product-modal-card,.discovery-modal-card,.order-policy-card) {
+  color: #f3f8f5 !important;
+  background-color: rgba(13, 23, 20, .62) !important;
+  background-image:
+    radial-gradient(ellipse 115% 90% at 0% 0%, rgba(31, 151, 103, .23), transparent 58%),
+    radial-gradient(ellipse 100% 80% at 100% 100%, rgba(132, 31, 57, .22), transparent 62%),
+    linear-gradient(145deg, rgba(32, 53, 44, .82), rgba(20, 25, 29, .84) 52%, rgba(30, 20, 28, .86)) !important;
+  border-color: rgba(174, 215, 196, .36) !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.19),
+    inset 0 -1px 0 rgba(148, 205, 174, .09),
+    0 20px 52px rgba(0,0,0,.30),
+    0 0 30px rgba(18, 133, 88, .10) !important;
+  backdrop-filter: blur(22px) saturate(158%) !important;
+  -webkit-backdrop-filter: blur(22px) saturate(158%) !important;
+}
+body.scentory-doomsday :is(.decant-copy,.decant-photo-card,.reviews-section,.brand-showcase-card,.discovery-studio,.houses-section,.hot-arrivals-section,.best-selling-section) {
+  border-radius: 28px;
+}
+body.scentory-doomsday :is(.brand-showcase-card,.discovery-studio,.hot-arrivals-section,.best-selling-section,.reviews-section,.houses-section) {
+  position: relative;
+  isolation: isolate;
+}
+body.scentory-doomsday :is(.brand-showcase-card,.discovery-studio,.hot-arrivals-section,.best-selling-section,.reviews-section,.houses-section)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  border-radius: inherit;
+  background:
+    radial-gradient(ellipse at 8% 0%, rgba(160, 231, 197, .10), transparent 38%),
+    radial-gradient(ellipse at 96% 100%, rgba(174, 47, 76, .10), transparent 42%);
+}
+
+/* Decant size panel and the trust ribbon. */
+body.scentory-doomsday .decant-list li {
+  background: linear-gradient(120deg, rgba(157, 220, 188, .13), rgba(15, 29, 26, .48) 55%, rgba(112, 30, 51, .12)) !important;
+  border-color: rgba(178, 219, 198, .30) !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.10) !important;
+  backdrop-filter: blur(12px);
+}
+body.scentory-doomsday .decant-list strong {
+  color: #082018 !important;
+  background: linear-gradient(115deg, #d5f1df, #91d5b4 55%, #c4d8ce) !important;
+  box-shadow: 0 5px 16px rgba(0,0,0,.22), inset 0 1px 0 rgba(255,255,255,.70) !important;
+}
+body.scentory-doomsday .trust-marquee {
+  background:
+    linear-gradient(105deg, rgba(15, 89, 64, .74), rgba(21, 30, 31, .90) 48%, rgba(94, 25, 46, .72)) !important;
+  border-top: 1px solid rgba(184, 224, 203, .42) !important;
+  border-bottom: 1px solid rgba(184, 224, 203, .35) !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.12), 0 12px 32px rgba(0,0,0,.22) !important;
+}
+
+/* New Arrivals, Best Selling and product cards: glass depth, not flat tiles. */
+body.scentory-doomsday :is(.hot-arrival-card,.best-seller-card,.scentory-coverflow-card,.rec-card,.anniversary-card) {
+  color: #f6faf7 !important;
+  background:
+    radial-gradient(ellipse 120% 80% at 0% 0%, rgba(171, 233, 201, .20), transparent 56%),
+    radial-gradient(ellipse 100% 75% at 100% 100%, rgba(149, 37, 65, .23), transparent 64%),
+    linear-gradient(145deg, rgba(38, 65, 53, .94), rgba(19, 30, 31, .96) 52%, rgba(38, 23, 34, .96)) !important;
+  border-color: rgba(190, 226, 207, .46) !important;
+  box-shadow: 0 24px 60px rgba(0,0,0,.42), 0 0 26px rgba(24,145,96,.13), inset 0 1px 0 rgba(255,255,255,.30), inset 0 -1px 0 rgba(255,255,255,.07) !important;
+  backdrop-filter: blur(22px) saturate(168%) !important;
+  -webkit-backdrop-filter: blur(22px) saturate(168%) !important;
+}
+body.scentory-doomsday :is(.scentory-coverflow-card.is-active,.hot-arrival-card:focus-visible,.best-seller-card:focus-visible) {
+  border-color: rgba(205, 246, 222, .78) !important;
+  box-shadow: 0 30px 76px rgba(0,0,0,.50), 0 0 0 1px rgba(255,255,255,.14), 0 0 44px rgba(31,169,111,.24), 0 0 28px rgba(155,38,68,.13), inset 0 1px 0 rgba(255,255,255,.42) !important;
+}
+body.scentory-doomsday .scentory-coverflow-card::after,
+body.scentory-doomsday .hot-arrival-card::after,
+body.scentory-doomsday .best-seller-card::after {
+  background: linear-gradient(100deg, transparent 8%, rgba(193, 239, 215, .18) 40%, rgba(170, 45, 75, .15) 68%, transparent 94%) !important;
+}
+body.scentory-doomsday :is(.hot-arrival-photo-wrap,.product-image-wrap,.photo,.product-modal-image) {
+  border-color: rgba(184, 224, 204, .32) !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.22), 0 8px 24px rgba(0,0,0,.18) !important;
+}
+body.scentory-doomsday :is(.hot-arrival-badge,.coverflow-card-badge,.hot-arrivals-tab) {
+  color: #082018 !important;
+  background: linear-gradient(115deg, #e2f7e9, #a9dfc1 60%, #c9d9d1) !important;
+  border: 1px solid rgba(224, 250, 235, .72) !important;
+  box-shadow: 0 7px 20px rgba(0,0,0,.24), inset 0 1px 0 rgba(255,255,255,.72) !important;
+}
+
+/* Shop cards, filters, size tiles and prices. */
+body.scentory-doomsday :is(.product,.product-card,.v31-card,.shop-page-intro,.discovery-refiner,.filter-chip,.quick-shop-chip,.price-tile,.product-size-btn,.v31-size,.search-suggestions,.more-nav-menu) {
+  border-color: rgba(174, 216, 196, .34) !important;
+}
+body.scentory-doomsday :is(.product-size-btn,.price-tile,.quick-shop-chip,.filter-chip,.details-link,.qty-controls button) {
+  color: #f2f8f4 !important;
+  background: linear-gradient(135deg, rgba(174, 225, 198, .14), rgba(17, 31, 27, .60) 56%, rgba(112, 30, 51, .14)) !important;
+  border: 1px solid rgba(180, 218, 199, .36) !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.14) !important;
+}
+body.scentory-doomsday :is(.product-size-btn.selected,.price-tile.selected,.quick-shop-chip.active,.filter-chip.active) {
+  color: #f8fffb !important;
+  background: linear-gradient(115deg, rgba(28, 154, 101, .72), rgba(18, 75, 59, .86) 58%, rgba(110, 36, 58, .70)) !important;
+  border-color: rgba(196, 240, 215, .76) !important;
+  box-shadow: 0 0 24px rgba(24, 154, 99, .22), inset 0 1px 0 rgba(255,255,255,.24) !important;
+}
+body.scentory-doomsday :is(.v31-from,.anniversary-card-price strong,.cart-price-line,.line-total,.sale-current-line,.sale-new-price) { color: #b8f1d1 !important; }
+
+/* Gradient calls-to-action, preserving secondary/ghost button hierarchy. */
+body.scentory-doomsday :is(.btn.primary,.hero .btn.primary,.v31-add,.quick-pick-btn,.order-cta .btn.primary,.home-view-all .btn,.order-buttons .btn:first-child) {
+  color: #f7fff9 !important;
+  background: linear-gradient(112deg, #a9e6c7 0%, #26956b 32%, #126449 58%, #70263e 100%) !important;
+  border: 1px solid rgba(210, 245, 224, .62) !important;
+  box-shadow: 0 10px 30px rgba(0,0,0,.30), 0 0 26px rgba(29, 151, 101, .22), inset 0 1px 0 rgba(255,255,255,.36) !important;
+}
+body.scentory-doomsday :is(.btn.primary:hover,.hero .btn.primary:hover,.v31-add:hover,.quick-pick-btn:hover,.order-cta .btn.primary:hover) {
+  filter: brightness(1.10) saturate(1.08);
+  box-shadow: 0 14px 36px rgba(0,0,0,.34), 0 0 34px rgba(32, 170, 112, .28), inset 0 1px 0 rgba(255,255,255,.42) !important;
+}
+body.scentory-doomsday :is(.btn.ghost,.hero .btn.ghost,.site-nav a,.more-nav summary,.details-link) {
+  color: #edf7f1 !important;
+  background: linear-gradient(125deg, rgba(169, 230, 199, .10), rgba(16, 28, 26, .46) 54%, rgba(111, 31, 53, .12)) !important;
+  border-color: rgba(178, 218, 198, .38) !important;
+}
+body.scentory-doomsday :is(.btn.dark,.order-buttons .btn:not(:first-child)) {
+  color: #f0f5f2 !important;
+  background: linear-gradient(135deg, rgba(7, 12, 14, .96), rgba(28, 37, 34, .92) 55%, rgba(54, 24, 36, .90)) !important;
+  border: 1px solid rgba(176, 215, 195, .30) !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.10) !important;
+}
+
+/* Brand houses, tools, reviews, ordering, about and FAQ panels. */
+body.scentory-doomsday .houses-section {
+  background:
+    radial-gradient(ellipse at 8% 0%, rgba(24, 141, 94, .24), transparent 44%),
+    radial-gradient(ellipse at 100% 100%, rgba(133, 30, 55, .22), transparent 46%),
+    linear-gradient(145deg, rgba(28, 45, 37, .88), rgba(13, 18, 22, .92) 58%, rgba(37, 20, 31, .90)) !important;
+  border-color: rgba(178, 218, 198, .36) !important;
+}
+body.scentory-doomsday .brand-logo-card {
+  background: linear-gradient(135deg, rgba(173, 227, 198, .13), rgba(17, 29, 27, .58) 56%, rgba(119, 31, 55, .12)) !important;
+  border-color: rgba(178, 219, 199, .34) !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.13), 0 12px 28px rgba(0,0,0,.22) !important;
+  backdrop-filter: blur(18px) saturate(150%);
+}
+body.scentory-doomsday .discovery-tool-card {
+  background: linear-gradient(145deg, rgba(39, 69, 55, .72), rgba(17, 27, 29, .78) 54%, rgba(54, 25, 39, .72)) !important;
+  border-color: rgba(179, 218, 198, .34) !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.17), 0 14px 34px rgba(0,0,0,.24) !important;
+}
+body.scentory-doomsday :is(.brand-feature-grid > div,.steps-grid article,.faq-grid details,.review-card,.about-stat-card,.order-item,.order-policy-card,.order-policy-card .policy-section) {
+  background: linear-gradient(140deg, rgba(164, 218, 189, .12), rgba(15, 27, 26, .56) 55%, rgba(112, 30, 52, .12)) !important;
+  border-color: rgba(174, 215, 195, .30) !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.12), 0 12px 28px rgba(0,0,0,.18) !important;
+}
+body.scentory-doomsday :is(.brand-showcase-card h2,.discovery-studio-head h2,.houses-head h2,.info-section h2,.about-section h2,.faq-section h2,.contact-section h2) { color: #f5faf7 !important; }
+body.scentory-doomsday :is(.brand-showcase-card p,.discovery-studio-head p,.houses-head p,.brand-disclaimer,.info-section p,.about-section p,.faq-section p,.contact-section p) { color: rgba(222, 235, 228, .78) !important; }
+
+/* Cart and checkout: keep form fields highly legible and visibly premium. */
+body.scentory-doomsday :is(.order-item,.order-items.empty,.order-form-field input,.order-form-field textarea,.order-form-field select,.charge-row select,.customer-fields input,.customer-fields textarea,.customer-fields select) {
+  color: #f5faf7 !important;
+  background: linear-gradient(130deg, rgba(165, 220, 190, .11), rgba(9, 16, 18, .70) 58%, rgba(112, 29, 52, .10)) !important;
+  border-color: rgba(177, 216, 196, .32) !important;
+}
+body.scentory-doomsday :is(input,select,textarea)::placeholder { color: rgba(218, 230, 223, .55) !important; }
+body.scentory-doomsday :is(.total-row,.total-row strong,.order-item-copy strong,.order-item-actions,.qty-controls b) { color: #f3f8f5 !important; }
+
+/* Product profile and recommendation panels. */
+body.scentory-doomsday :is(.buy-block,.facts,.recommend,.rec-card,.product-modal-card) {
+  border-color: rgba(180, 220, 200, .38) !important;
+}
+body.scentory-doomsday .profile-source-note { color: #c1d1c9 !important; }
+body.scentory-doomsday :is(.facts .fact-row,.profile-row,.profile-item) { border-color: rgba(174, 214, 194, .22) !important; }
+
+/* Footer: finish the page with the same continuous cinematic colour atmosphere. */
+body.scentory-doomsday footer {
+  color: rgba(221, 234, 226, .76) !important;
+  background:
+    radial-gradient(ellipse at 10% 0%, rgba(24, 133, 91, .20), transparent 48%),
+    radial-gradient(ellipse at 100% 100%, rgba(126, 29, 53, .18), transparent 48%),
+    linear-gradient(120deg, rgba(11, 22, 19, .92), rgba(17, 19, 25, .96) 55%, rgba(31, 17, 27, .94)) !important;
+  border-top: 1px solid rgba(175, 215, 195, .30) !important;
+  box-shadow: 0 -12px 34px rgba(0,0,0,.18), inset 0 1px 0 rgba(255,255,255,.08) !important;
+}
+body.scentory-doomsday a { text-decoration-color: rgba(155, 223, 184, .48); }
+body.scentory-doomsday :is(button,a,input,select,textarea,summary):focus-visible {
+  outline: 2px solid rgba(157, 239, 196, .92) !important;
+  outline-offset: 3px;
+}
+
+/* Product page header and modal overlays. */
+body.scentory-doomsday :is(.s85-compare-modal,.discovery-modal,.image-modal,.product-modal,.order-policy-modal) {
+  background: rgba(3, 7, 9, .78) !important;
+  backdrop-filter: blur(22px) saturate(145%) !important;
+  -webkit-backdrop-filter: blur(22px) saturate(145%) !important;
+}
+
+/* Mobile: keep the gradient richness, but lower blur and glow for smooth scrolling. */
+@media (max-width: 760px) {
+  body.scentory-doomsday {
+    background-image:
+      radial-gradient(ellipse 110% 30% at 50% 0%, rgba(27, 132, 91, .34), transparent 72%),
+      radial-gradient(ellipse 90% 34% at 100% 30%, rgba(132, 28, 54, .27), transparent 72%),
+      radial-gradient(ellipse 100% 38% at 0% 72%, rgba(18, 92, 76, .24), transparent 74%),
+      linear-gradient(155deg, #070a0c 0%, #10201b 38%, #17141b 72%, #080a0d 100%) !important;
+  }
+  body.scentory-doomsday :is(.topbar,.phead,.site-nav,.decant-copy,.decant-photo-card,.trust-marquee,.catalog-panel,.toolbar,.hot-arrivals-section,.best-selling-section,.reviews-section,.brand-showcase-card,.discovery-studio,.discovery-tool-card,.houses-section,.order-card,.product,.buy-block,.facts,.recommend,.rec-card,.scentory-coverflow-card,.hot-arrival-card,.best-seller-card,.product-modal-card,.discovery-modal-card) {
+    backdrop-filter: blur(13px) saturate(142%) !important;
+    -webkit-backdrop-filter: blur(13px) saturate(142%) !important;
+  }
+  body.scentory-doomsday :is(.hot-arrival-card,.best-seller-card,.scentory-coverflow-card,.rec-card) {
+    box-shadow: 0 16px 36px rgba(0,0,0,.36), 0 0 18px rgba(24,145,96,.10), inset 0 1px 0 rgba(255,255,255,.25) !important;
+  }
+}
+
+@media (max-width: 640px) {
+  body.scentory-doomsday .hero::before {
+    background-image:
+      linear-gradient(125deg, rgba(3, 19, 14, .68), rgba(14, 103, 70, .24) 38%, rgba(112, 26, 49, .34) 72%, rgba(4, 8, 12, .72)),
+      radial-gradient(ellipse at 18% 24%, rgba(33, 165, 111, .22), transparent 42%),
+      radial-gradient(ellipse at 84% 18%, rgba(161, 40, 67, .21), transparent 42%),
+      url("hero-scentory-main-mobile.webp?v=3070") center center / cover no-repeat !important;
+  }
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  body.scentory-doomsday :is(.topbar,.phead,.decant-copy,.decant-photo-card,.trust-marquee,.catalog-panel,.toolbar,.hot-arrivals-section,.best-selling-section,.reviews-section,.brand-showcase-card,.discovery-studio,.discovery-tool-card,.houses-section,.order-card,.product,.buy-block,.facts,.recommend,.rec-card,.scentory-coverflow-card,.hot-arrival-card,.best-seller-card) {
+    background-color: rgba(12, 23, 19, .96) !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.scentory-doomsday *, body.scentory-doomsday *::before, body.scentory-doomsday *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+}
