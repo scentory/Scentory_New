@@ -1,0 +1,114 @@
+{
+  "version": "V74.2",
+  "baseline": "SCENTORY_V74_1_FULL_MASTER.zip",
+  "release_date": "2026-12-11",
+  "release_type": "new_product_catalogue_and_poster_addition",
+  "catalogue": {
+    "product_count_before": 150,
+    "product_count_after": 151,
+    "new_product_id": "liquid-brun-limited-edition",
+    "new_product_name": "Liquid Brun Limited Edition",
+    "new_arrival_sequence": 13
+  },
+  "new_product": {
+    "poster": "liquid-brun-limited-edition-poster-v742.png",
+    "product_page": "liquid-brun-limited-edition.html",
+    "prices_bdt": {
+      "3 ML": 220,
+      "6 ML": 380,
+      "10 ML": 550,
+      "15 ML": 770
+    },
+    "availability": {
+      "3 ML": true,
+      "6 ML": true,
+      "10 ML": true,
+      "15 ML": true
+    },
+    "premium_atomizer": "6 ML",
+    "note_sources": [
+      "https://www.fragrantica.com/perfume/French-Avenue/Liquid-Brun-Limited-Edition-123526.html",
+      "https://frenchavenue.com/products/liquid-brun"
+    ],
+    "performance_and_projection": "Not rated / not verified; no numeric claims added."
+  },
+  "pricing_audit": {
+    "existing_active_product_prices_changed": [],
+    "existing_active_product_stock_changed": [],
+    "all_150_existing_catalogue_records_preserved_unchanged": true,
+    "standard_liquid_brun_by_french_avenue_edp": {
+      "prices_bdt": {
+        "3 ML": 230,
+        "6 ML": 410,
+        "10 ML": 610,
+        "15 ML": 860
+      },
+      "15 ML_available": false
+    },
+    "historical_v64_limited_edition_prices_bdt": {
+      "3 ML": 230,
+      "6 ML": 399,
+      "10 ML": 580,
+      "15 ML": 800
+    },
+    "latest_user_supplied_limited_edition_prices_bdt": {
+      "3 ML": 220,
+      "6 ML": 380,
+      "10 ML": 550,
+      "15 ML": 770
+    },
+    "historical_price_difference_bdt": {
+      "3 ML": -10,
+      "6 ML": -19,
+      "10 ML": -30,
+      "15 ML": -30
+    },
+    "historical_note": "The earlier Limited Edition record was removed in V67 and was not part of the active V74.1 catalogue. The current prices follow the latest list supplied for this release."
+  },
+  "new_arrivals": {
+    "sequence_assigned": 13,
+    "automatic_selection": "Newest 11 products by newArrivalSequence",
+    "newest_position": "Centre of the New to Scentory coverflow",
+    "oldest_carousel_entries_removed": 1,
+    "best_selling_selection_changed": false
+  },
+  "cache": {
+    "catalogue_data_version": "7420",
+    "main_catalogue_script_reference": "script-scentory-v3048.js?v=7420"
+  },
+  "changed_files": [
+    "index.html",
+    "shop.html",
+    "order.html",
+    "script-scentory-v3048.js",
+    "perfumes.json",
+    "sitemap.xml"
+  ],
+  "added_files": [
+    "CHANGE_MANIFEST_V742.json",
+    "README_V742.txt",
+    "liquid-brun-limited-edition.html",
+    "liquid-brun-limited-edition-poster-v742.png"
+  ],
+  "deleted_files": [],
+  "deployment": {
+    "full_master": "Deploy all contents to a clean site root.",
+    "updates_only": "Overlay the changed/new files on the exact SCENTORY V74.1 deployment.",
+    "mobile_upload": "Extract Parts 1, 2, 3 and 4 in order. Upload each extracted file to the repository root and commit the batch before proceeding.",
+    "do_not_upload_zip_files_to_repository": true,
+    "no_deletions": true,
+    "live_deployment_performed": false
+  },
+  "validation": {
+    "catalogue_json_schema": "PASS — 151 records",
+    "existing_catalogue_record_comparison": "PASS — all 150 V74.1 records unchanged",
+    "product_page_price_and_stock_audit": "PASS — 151 product pages checked against catalogue size prices, enabled states and JSON-LD offers",
+    "new_product_prices": "PASS — 220/380/550/770 Tk",
+    "new_product_stock": "PASS — all four sizes available",
+    "standard_liquid_brun_prices_and_stock": "PASS — 230/410/610/860 Tk; 15 ML unavailable",
+    "new_arrivals_sequence": "PASS — sequence 13 is the newest item in the 11-product rotation",
+    "poster_and_sitemap": "PASS",
+    "zip_integrity": "PASS_AFTER_BUILD",
+    "delta_reconstruction": "PASS_AFTER_BUILD"
+  }
+}

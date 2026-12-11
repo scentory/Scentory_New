@@ -12649,6 +12649,130 @@
     }
   },
   {
+    "id": "liquid-brun-limited-edition",
+    "name": "Liquid Brun Limited Edition",
+    "status": "available",
+    "image": "liquid-brun-limited-edition-poster-v742.png",
+    "tags": [
+      "Sweet",
+      "Amber",
+      "Aromatic",
+      "Warm Spicy",
+      "Citrus",
+      "Woody",
+      "Date Night",
+      "Winter"
+    ],
+    "recommendation": "A warm aromatic fougère with lavender, cardamom and citrus over floral woods, vanilla, tonka and amber, suited to cooler-weather evenings.",
+    "profile": {
+      "schemaVersion": 2,
+      "character": [
+        "vanilla",
+        "amber",
+        "citrus",
+        "aromatic",
+        "warm spicy",
+        "floral",
+        "woody"
+      ],
+      "occasions": [
+        "date",
+        "party",
+        "formal"
+      ],
+      "climates": [
+        "winter",
+        "ac"
+      ],
+      "strength": 0,
+      "projection": 0,
+      "longevity": 0,
+      "sweetness": 3,
+      "freshness": 3,
+      "warmth": 3,
+      "officeSafety": 3,
+      "heatSafety": 3,
+      "versatility": 3,
+      "evidence": "fragrantica-notes-only-pending-wear-review",
+      "reviewedAt": "2026-12-11",
+      "topPickEligible": false,
+      "scope": "perfume"
+    },
+    "details": {
+      "verification": "fragrantica-notes",
+      "notes": {
+        "top": [
+          "Cardamom",
+          "Lavender",
+          "Citrus"
+        ],
+        "heart": [
+          "Orange Blossom",
+          "Guaiac Wood",
+          "Rose"
+        ],
+        "base": [
+          "Vanilla",
+          "Tonka",
+          "Amber",
+          "Oak Moss"
+        ],
+        "pyramidStatus": "verified-or-supplied"
+      },
+      "keyNotes": "Cardamom, Lavender, Orange Blossom, Guaiac Wood, Vanilla, Tonka, Amber",
+      "performance": "Not rated yet. Results vary with use, weather, fabric and skin chemistry.",
+      "projection": "Not verified / not published. No projection estimate is provided.",
+      "bestWear": "SCENTORY guidance: Cooler weather, evenings, dates and special occasions are a sensible fit for its warm aromatic character; use lightly in hot weather.",
+      "comparison": "No confirmed exact dupe or inspired-by comparison is added. This Limited Edition has a distinct published note pyramid from the standard Liquid Brun EDP.",
+      "overview": "A warm aromatic fougère with a bright citrus, lavender and cardamom opening, a floral-woody heart, and a vanilla, tonka, amber and oak moss base.",
+      "profileScope": "perfume",
+      "sourceNote": "The top, heart and base notes were checked against the exact Fragrantica Liquid Brun Limited Edition listing. French Avenue’s official Liquid Brun page presents the Limited Edition as a distinct higher-concentration, first-and-last-batch release. Longevity and projection are not independently verified here.",
+      "sources": [
+        {
+          "title": "Fragrantica — Liquid Brun Limited Edition by French Avenue",
+          "url": "https://www.fragrantica.com/perfume/French-Avenue/Liquid-Brun-Limited-Edition-123526.html",
+          "type": "community"
+        },
+        {
+          "title": "French Avenue — Liquid Brun official product page",
+          "url": "https://frenchavenue.com/products/liquid-brun",
+          "type": "brand"
+        }
+      ],
+      "comparisonType": "not-marketed-as-inspired-by",
+      "comparisonSources": []
+    },
+    "sizes": {
+      "3ml": {
+        "price": 220,
+        "available": true,
+        "premium": false
+      },
+      "6ml": {
+        "price": 380,
+        "available": true,
+        "premium": true
+      },
+      "10ml": {
+        "price": 550,
+        "available": true,
+        "premium": false
+      },
+      "15ml": {
+        "price": 770,
+        "available": true,
+        "premium": false
+      }
+    },
+    "prices": {
+      "3 ML": 220,
+      "6 ML": 380,
+      "10 ML": 550,
+      "15 ML": 770
+    },
+    "newArrivalSequence": 13
+  },
+  {
     "id": "vulcan-feu-by-french-avenue-edp",
     "name": "Vulcan Feu by French Avenue (EDP)",
     "status": "available",

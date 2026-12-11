@@ -5,7 +5,7 @@ const WHATSAPP_NUMBER = '8801410939978';
 const FACEBOOK_PAGE_URL = 'https://m.me/Scentorybd';
 // Paste your deployed Google Apps Script Web App URL below. Keep it blank until setup.
 const GOOGLE_SCRIPT_URL = ''; // Example: https://script.google.com/macros/s/XXXXX/exec
-const DATA_VERSION = '7400';
+const DATA_VERSION = '7420';
 const BEST_SELLING_IDS = [
   'dior-sauvage-edt',
   'jpg-le-male-le-parfum',
@@ -24,6 +24,7 @@ const BEST_SELLING_IDS = [
 // The carousel is populated from perfumes.json using newArrivalSequence.
 // Fixed 11-card rotation: newest is the active centre card; the oldest drops from this carousel only.
 let HOT_ARRIVAL_IDS = [
+  'liquid-brun-limited-edition',
   'eau-de-brun-by-french-avenue',
   'lattafa-angham-edp',
   'kiss-and-sea-nicotine',
@@ -34,7 +35,6 @@ let HOT_ARRIVAL_IDS = [
   'royal-blend-sequoia-by-french-avenue',
   'ameer-al-oudh-intense-oud-edp',
   'spicebomb-extreme',
-  'hawas-diva-edp',
 ];
 
 
