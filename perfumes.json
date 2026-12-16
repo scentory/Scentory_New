@@ -8259,7 +8259,7 @@
       },
       "6ml": {
         "price": 440,
-        "available": true,
+        "available": false,
         "premium": true
       },
       "10ml": {
@@ -12760,7 +12760,7 @@
       },
       "15ml": {
         "price": 770,
-        "available": true,
+        "available": false,
         "premium": false
       }
     },
@@ -16597,5 +16597,125 @@
       "15 ML": 970
     },
     "newArrivalSequence": 12
+  },
+  {
+    "id": "hawas-boa",
+    "name": "Hawas BOA",
+    "status": "available",
+    "image": "hawas-boa-poster-v743.webp",
+    "tags": [
+      "Fruity",
+      "Citrus",
+      "Green",
+      "Woody",
+      "Vanilla",
+      "Summer",
+      "Date Night"
+    ],
+    "recommendation": "A bright green-fruity opening of pomelo, prickly pear and apple, moving through tonka and driftwood to warm vanilla woods. A flexible pick for daytime and evenings.",
+    "profile": {
+      "schemaVersion": 2,
+      "character": [
+        "fruity",
+        "citrus",
+        "green",
+        "woody",
+        "aromatic",
+        "vanilla"
+      ],
+      "occasions": [
+        "daily",
+        "date",
+        "party"
+      ],
+      "climates": [
+        "hot",
+        "ac",
+        "winter"
+      ],
+      "strength": 0,
+      "projection": 0,
+      "longevity": 0,
+      "sweetness": 3,
+      "freshness": 4,
+      "warmth": 3,
+      "officeSafety": 3,
+      "heatSafety": 3,
+      "versatility": 4,
+      "evidence": "rasasi-official-notes-only-pending-wear-review",
+      "reviewedAt": "2026-12-16",
+      "topPickEligible": false,
+      "scope": "perfume"
+    },
+    "details": {
+      "verification": "rasasi-official-notes",
+      "notes": {
+        "top": [
+          "Madagascar Pomelo",
+          "Prickly Pear",
+          "Green Apple",
+          "Orange Blossom"
+        ],
+        "heart": [
+          "Tonka Bean",
+          "Driftwood",
+          "Flowerpool",
+          "Olibanum"
+        ],
+        "base": [
+          "Sandalwood",
+          "Ambronova",
+          "Vetiver",
+          "Vanilla"
+        ],
+        "pyramidStatus": "verified-or-supplied"
+      },
+      "keyNotes": "Pomelo, Prickly Pear, Green Apple, Tonka Bean, Driftwood, Sandalwood, Vanilla",
+      "performance": "Not rated by Scentory yet. Results vary with skin, weather, fabric and spray count.",
+      "projection": "Not verified by Scentory. No numeric projection claim is made.",
+      "bestWear": "The Rasasi description suggests warm-weather daytime wear, with its woody vanilla finish also suited to cooler evenings and dates.",
+      "comparison": "No verified inspired-by or exact-dupe comparison is provided.",
+      "overview": "Hawas BOA is a Rasasi Eau de Parfum with a green fruity opening, a tonka and driftwood heart, and a woody vanilla base.",
+      "profileScope": "perfume",
+      "sourceNote": "The note pyramid and Eau de Parfum designation were checked against Rasasi’s official product page. Scentory has not measured wear time or projection. Price and size availability come from Scentory’s supplied list.",
+      "sources": [
+        {
+          "title": "Rasasi — Hawas For Him Boa Limited Edition",
+          "url": "https://rasasistore.com/products/hawas-for-him-boa-limited-edition",
+          "type": "brand"
+        }
+      ],
+      "comparisonType": "not-marketed-as-inspired-by",
+      "comparisonSources": []
+    },
+    "sizes": {
+      "3ml": {
+        "price": 310,
+        "available": true,
+        "premium": false
+      },
+      "6ml": {
+        "price": 520,
+        "available": true,
+        "premium": true
+      },
+      "10ml": {
+        "price": 760,
+        "available": true,
+        "premium": false
+      },
+      "15ml": {
+        "price": 1080,
+        "available": false,
+        "premium": false
+      }
+    },
+    "prices": {
+      "3 ML": 310,
+      "6 ML": 520,
+      "10 ML": 760,
+      "15 ML": 1080
+    },
+    "newArrivalSequence": 14
   }
 ]
