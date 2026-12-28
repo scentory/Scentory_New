@@ -1,0 +1,94 @@
+dialog.scentory-price-popup {
+  box-sizing: border-box;
+  width: min(92vw, 660px, 75vh);
+  width: min(92vw, 660px, 75dvh);
+  max-width: none;
+  max-height: min(94vh, 94dvh);
+  margin: auto;
+  padding: 0;
+  border: 1px solid rgba(236, 216, 168, .52);
+  border-radius: 18px;
+  overflow: visible;
+  color: #fff;
+  background: linear-gradient(135deg, rgba(19, 32, 31, .96), rgba(10, 12, 17, .97));
+  box-shadow: 0 32px 90px rgba(0, 0, 0, .75), 0 0 30px rgba(155, 123, 63, .2);
+}
+
+dialog.scentory-price-popup::backdrop {
+  background: rgba(1, 5, 7, .82);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+
+.scentory-price-popup__image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+  border-radius: 17px 17px 0 0;
+}
+
+.scentory-price-popup__close {
+  position: absolute;
+  z-index: 2;
+  top: 9px;
+  right: 9px;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, .7);
+  border-radius: 50%;
+  background: rgba(0, 0, 0, .7);
+  color: #fff;
+  font: 700 26px/1 system-ui, sans-serif;
+  cursor: pointer;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+.scentory-price-popup__close:focus-visible,
+.scentory-price-popup__link:focus-visible {
+  outline: 3px solid #ffd486;
+  outline-offset: 3px;
+}
+
+.scentory-price-popup__footer {
+  display: flex;
+  justify-content: center;
+  padding: 9px 12px 12px;
+}
+
+.scentory-price-popup__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 22px;
+  border: 1px solid rgba(250, 212, 151, .55);
+  border-radius: 999px;
+  background: linear-gradient(120deg, #e8c486, #f3dca9);
+  color: #15110a;
+  font: 800 14px/1.2 system-ui, sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+@media (max-width: 480px) {
+  dialog.scentory-price-popup {
+    width: min(calc(100vw - 24px), 75dvh);
+    border-radius: 14px;
+  }
+  .scentory-price-popup__image { border-radius: 13px 13px 0 0; }
+  .scentory-price-popup__footer { padding: 7px 10px 10px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  dialog.scentory-price-popup[open] { animation: scentoryPricePopupIn .25s ease-out both; }
+  @keyframes scentoryPricePopupIn {
+    from { opacity: 0; transform: translateY(12px) scale(.98); }
+    to { opacity: 1; transform: none; }
+  }
+}
